@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Brightness" parent="android:Theme.Light.NoTitleBar" />
+
+    <style name="Theme.Brightness.Dialog" parent="android:Theme.Dialog">
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+        <item name="android:windowBackground">@drawable/dialog_border</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Brightness</string>
+    <string name="label_brightness">밝기</string>
+    <string name="label_color_temp">색온도</string>
+    <string name="label_max">최대</string>
+    <string name="label_min">최소</string>
+    <string name="label_warm">따뜻하게</string>
+    <string name="label_cool">차갑게</string>
+    <string name="btn_plus">+</string>
+    <string name="btn_minus">−</string>
+    <string name="btn_close">+</string>
+</resources>

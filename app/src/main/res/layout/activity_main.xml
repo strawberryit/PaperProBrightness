@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="32dp"
+    android:paddingEnd="8dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="32dp">
+
+    <!-- 닫기 버튼 (오른쪽 정렬) -->
+    <TextView
+        android:id="@+id/btn_close"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="-20dp"
+        android:layout_marginEnd="-20dp"
+        android:padding="10dp"
+        android:gravity="center"
+        android:text="@string/btn_close"
+        android:textSize="40sp"
+        android:rotation="45"
+        android:textColor="@color/eink_black"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- 밝기 패널 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp">
+
+            <!-- 아이콘 + 제목 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="☀"
+                android:textSize="40sp"
+                android:textColor="@color/eink_black"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_brightness"
+                android:textSize="24sp"
+                android:textColor="@color/eink_black"
+                android:gravity="center"
+                android:paddingBottom="12dp" />
+
+            <!-- 상단 라벨 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_max"
+                android:textSize="18sp"
+                android:textColor="@color/eink_gray"
+                android:paddingBottom="8dp" />
+
+            <!-- + 버튼 -->
+            <TextView
+                android:id="@+id/btn_brightness_plus"
+                android:layout_width="96dp"
+                android:layout_height="56dp"
+                android:gravity="center"
+                android:text="@string/btn_plus"
+                android:textSize="36sp"
+                android:textColor="@color/eink_black"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- 바 인디케이터 (터치/드래그 가능) -->
+            <LinearLayout
+                android:id="@+id/brightness_bar_container"
+                android:layout_width="96dp"
+                android:layout_height="360dp"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- - 버튼 -->
+            <TextView
+                android:id="@+id/btn_brightness_minus"
+                android:layout_width="96dp"
+                android:layout_height="56dp"
+                android:gravity="center"
+                android:text="@string/btn_minus"
+                android:textSize="36sp"
+                android:textColor="@color/eink_black"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- 하단 라벨 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_min"
+                android:textSize="18sp"
+                android:textColor="@color/eink_gray"
+                android:paddingTop="8dp" />
+        </LinearLayout>
+
+        <!-- 세로 구분선 -->
+        <View
+            android:layout_width="2dp"
+            android:layout_height="match_parent"
+            android:background="@color/eink_light_gray"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 색온도 패널 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp">
+
+            <!-- 아이콘 + 제목 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="◐"
+                android:textSize="40sp"
+                android:textColor="@color/eink_black"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_color_temp"
+                android:textSize="24sp"
+                android:textColor="@color/eink_black"
+                android:gravity="center"
+                android:paddingBottom="12dp" />
+
+            <!-- 상단 라벨 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_warm"
+                android:textSize="18sp"
+                android:textColor="@color/eink_gray"
+                android:paddingBottom="8dp" />
+
+            <!-- + 버튼 -->
+            <TextView
+                android:id="@+id/btn_color_temp_plus"
+                android:layout_width="96dp"
+                android:layout_height="56dp"
+                android:gravity="center"
+                android:text="@string/btn_plus"
+                android:textSize="36sp"
+                android:textColor="@color/eink_black"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- 바 인디케이터 (터치/드래그 가능) -->
+            <LinearLayout
+                android:id="@+id/color_temp_bar_container"
+                android:layout_width="96dp"
+                android:layout_height="360dp"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- - 버튼 -->
+            <TextView
+                android:id="@+id/btn_color_temp_minus"
+                android:layout_width="96dp"
+                android:layout_height="56dp"
+                android:gravity="center"
+                android:text="@string/btn_minus"
+                android:textSize="36sp"
+                android:textColor="@color/eink_black"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- 하단 라벨 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_cool"
+                android:textSize="18sp"
+                android:textColor="@color/eink_gray"
+                android:paddingTop="8dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
